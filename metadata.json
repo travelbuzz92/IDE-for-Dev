@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Gemini Web-Builder IDE",
+  "description": "A high-performance AI IDE designed to build, preview, and iterate on websites in real-time using Gemini models with a clean, dark OpenAI-style interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
